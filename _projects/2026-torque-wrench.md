@@ -73,21 +73,27 @@ stress (anywhere) and deflection of the load point.
     Density = .16 lbs/in^3
 
 3. Diagram communicating how loads and boundary conditions were applied to your FEM model.
+    The applied load was caluclated by dividing the the required moment 600 Nm by the length of our handle to the center of the drive, 18 in. We applied this load to the face highlighted below in the x direction. 
+    <img src="{{ '/assets/images/applied_force.jpeg' | relative_url }}" alt="Final FEM applied force" width="500">
+    Figure 6: Final design diagram of where and how the load was applied in the FEM model
 
+    I applied boundary conditions to the top 0.4 in of the drive, where it could not displace at all in the x, y, and x directions. The bottom 0.1 in of the drive was still allowed to move, unlike our assumptions for the hand calculation where the entire 0.5 in of the drive was fixed and not allowed to displace at all. 
+    <img src="{{ '/assets/images/boundary_cond.jpeg' | relative_url }}" alt="Final FEM boundary conditions" width="500">
+    Figure 7: Final design diagram of where and how boundary contions were applied on drive in the FEM model
 
 4. Contour plot of maximum normal stress from FEM
     <img src="{{ '/assets/images/final_normal_stress.png' | relative_url }}" alt="Final FEM normal stress" width="500">
-    Figure 6: Final design normal stress contour plot from FEM analysis
+    Figure 8: Final design normal stress contour plot from FEM analysis
 
 5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection.
 
     The maximum normal stress in the FEM is 69.0 ksi and is concentrated on the bottom right corner of the drive if viewed from above. This corner is in tension while the other is in compression (this other corner is where the minimum normal stress is felt). The load point deflection is 1.2123 inches felt on the end of the handle, while the drive head has a minimum deflection of 0 inches, which is what we set as our boundary condition. 
 
     <img src="{{ '/assets/images/final_normal_zoom.png' | relative_url }}" alt="Final FEM normal stress zoomed" width="500">
-    Figure 7: Final design normal stress contour plot from FEM analysis zoomed in on the drive-handle connection
+    Figure 9: Final design normal stress contour plot from FEM analysis zoomed in on the drive-handle connection
 
     <img src="{{ '/assets/images/final_deflection.png' | relative_url }}" alt="Final FEM deflection" width="500">
-    Figure 8: Final design deflection across troque wrench from FEM analysis
+    Figure 10: Final design deflection across troque wrench from FEM analysis
 
 6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
 
