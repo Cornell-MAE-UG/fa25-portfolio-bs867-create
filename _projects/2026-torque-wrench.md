@@ -74,7 +74,7 @@ stress (anywhere) and deflection of the load point.
 
 3. Diagram communicating how loads and boundary conditions were applied to your FEM model.
     
-    The applied load was caluclated by dividing the the required moment 600 Nm by the length of our handle to the center of the drive, 18 in. We applied this load to the face highlighted below in the x direction. 
+    The applied load was caluclated by dividing the the required moment 600 lbf⋅in by the length of our handle to the center of the drive, 18 in. We applied this load to the face highlighted below in the x direction. 
     <img src="{{ '/assets/images/applied_force.jpeg' | relative_url }}" alt="Final FEM applied force" width="500">
     Figure 6: Final design diagram of where and how the load was applied in the FEM model
 
