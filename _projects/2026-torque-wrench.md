@@ -20,17 +20,22 @@ Partner: Nayana Zachariah (netID: ngz3)
     <img src="{{ '/assets/images/torque_wrench_base_calc.jpeg' | relative_url }}" alt="Torque wrench baseline calculations" width="500">
     Figure 1: Calculations of baseline design's max normal stress and deflection of load point
 
-2.Results from FEM calculation of base design. From the FEM find the maximum normal
+2. Results from FEM calculation of base design. From the FEM find the maximum normal
 stress (anywhere) and deflection of the load point.
 
     The maximum normal stress is 71.9 ksi at the bottom right if viewed from above. The deflection at the load point is 0.4653 inches. 
 
-    <img src="{{ '/assets/images/base_deflection.png' | relative_url }}" alt="Base FEM deflection" width="500">
-    Figure 2: Baseline design deflection across troque wrench from FEM analysis
-    <img src="{{ '/assets/images/base_normal_stress.png' | relative_url }}" alt="Base FEM normal stress" width="500">
-    Figure 3: Baseline design normal stress contour plot from FEM analysis
-    <img src="{{ '/assets/images/base_normal_zoom.png' | relative_url }}" alt="Base FEM normal stress zoomed" width="500">
-    Figure 4: Baseline design normal stress contour plot from FEM analysis zoomed in on the drive-handle connection
+   <img src="{{ '/assets/images/base_deflection.png' | relative_url }}" alt="Base FEM deflection" width="500">
+
+   Figure 2: Baseline design deflection across troque wrench from FEM analysis
+   
+   <img src="{{ '/assets/images/base_normal_stress.png' | relative_url }}" alt="Base FEM normal stress" width="500">
+   
+   Figure 3: Baseline design normal stress contour plot from FEM analysis
+   
+   <img src="{{ '/assets/images/base_normal_zoom.png' | relative_url }}" alt="Base FEM normal stress zoomed" width="500">
+   
+   Figure 4: Baseline design normal stress contour plot from FEM analysis zoomed in on the drive-handle connection
 
 ## Questions:
 
