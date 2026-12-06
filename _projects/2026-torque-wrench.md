@@ -102,3 +102,4 @@ I would reach out to experts in my field or seniors at work who have more experi
 
 4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
 
+I think that lifelong learning is essential for engineers because we are always changing and adapting- creating new technologies, the rise of AI, new rules and regulations, etc. I envision myself pursuing higher education while starting my career to continue learning new things. In the future, I envision myself always trying and learning new technologies that come out to see their uses and benefits and keeping up with academic reports to see how engineering academia changes.   
