@@ -476,20 +476,20 @@ This case study explores the active submarine system’s ability to control head
 # Appendix
 ### Data
 
-[1](https://drive.google.com/file/d/1wit_u2cBR4GMOjX6djbIpZCuGwkSrU1N/view) Yaw_0.100hz 
+[[1]](https://drive.google.com/file/d/1wit_u2cBR4GMOjX6djbIpZCuGwkSrU1N/view) Yaw_0.100hz 
 
-[2] Yaw_0.150hz (https://drive.google.com/file/d/1HdFTNtuoAw0GfanAuAmO8c2l9N2USFN4/view)
+[[2]](https://drive.google.com/file/d/1HdFTNtuoAw0GfanAuAmO8c2l9N2USFN4/view) Yaw_0.150hz 
 
-[3] Yaw_0.200hz (https://drive.google.com/file/d/1tgyzlagqDm6DBHA10wRV4_1BXcyn1Qcm/view)
+[[3]](https://drive.google.com/file/d/1tgyzlagqDm6DBHA10wRV4_1BXcyn1Qcm/view) Yaw_0.200hz 
 
-[4] Yaw_0.300hz (https://drive.google.com/file/d/1iPpfScx1T_1HRFIUBtI_x_JEPriMUOkp/view)
+[[4]](https://drive.google.com/file/d/1iPpfScx1T_1HRFIUBtI_x_JEPriMUOkp/view) Yaw_0.300hz 
 
-[5] Yaw_0.500hz (https://drive.google.com/file/d/1Pge7Q6UkJf6hplOLQXOf1WWqMWe0i4jD/view)
+[[5]](https://drive.google.com/file/d/1Pge7Q6UkJf6hplOLQXOf1WWqMWe0i4jD/view) Yaw_0.500hz 
 
-[6] Yaw_0.650hz (https://drive.google.com/file/d/15dg2dHIRXFcK8RDXKX27E8CNHUKoW_a9/view)
+[[6]](https://drive.google.com/file/d/15dg2dHIRXFcK8RDXKX27E8CNHUKoW_a9/view) Yaw_0.650hz 
 
-[7] Yaw_0.900hz (https://drive.google.com/file/d/1J5vfz9WjnHj3XCktoe6dxiaFOkbCW3ri/view)
+[[7]](https://drive.google.com/file/d/1J5vfz9WjnHj3XCktoe6dxiaFOkbCW3ri/view) Yaw_0.900hz 
 
 [8] ChatGPT
 
-[9] MAE 3260 Week 4 Lecture Notes (Laplace Transform & Transfer Functions)
+[[9]] MAE 3260 Week 4 Lecture Notes (Laplace Transform & Transfer Functions)
