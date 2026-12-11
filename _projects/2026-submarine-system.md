@@ -6,6 +6,31 @@ image: /assets/images/submarine.png
 ---
 Group: Nayana Zachariah, Catherine Seo, Suri Skomra, Ei Thiri Kyaw
 
+# What's Sub??
+
+## Topic of Interest: 6 DOF Autonomous Underwater Vehicle
+
+**By: Ei Thiri Kyaw, Badia Syed, Suri Skomra, Nayana Zachariah, Catherine Seo**
+
+## Abstract
+
+For this project, we aim to investigate the dynamics and control of a six-degree-of-freedom autonomous underwater vehicle (AUV), with a particular focus on its yaw motion. We chose this project because AUVs are widely used for ocean exploration and provide an interesting application of system dynamics and control theory. We plan to develop a mathematical model of the vehicle’s yaw dynamics, analyze its open-loop behavior, and investigate feedback control strategies for stability and command following. Additionally, we aim to examine how external disturbances, such as ocean currents, affect the vehicle’s motion and evaluate how effectively the controller rejects these disturbances.
+
+**List of MAE 3260 concepts or skills used in this group work:**
+
+We used modeling with ODEs, transfer functions, state space models, block diagrams, open loop systems, parameter estimation, steady state behavior analysis, frequency response, passive design, bode plots, feedback control law, command following, and disturbance rejection.
+
+**Catherine:** Acquired real time data, wrote introduction, defined ODE and transfer function, and estimated vehicle parameters.
+
+**Ei:** Wrote the equations of motion and explained relevant variables/assumptions and created the simulation. I learned that you can simplify a complex physical system into a mathematical model using reasonable assumptions and simulate its dynamic behavior.
+
+**Suri:** Created state-space model and block diagram showing inputs, states, and outputs.
+
+**Nayana:** Drew bode plots and conducted an open-loop analysis to examine stability and other behaviors. I took away from the open loop analysis how the submarine lacks its own heading restoration so feedback control is required for accurate heading.
+
+**Badia:** Created two feedback controllers (P and PD controllers) and found controller parameters for specific criteria. My main takeaway from designing the feedback controller is that it’s a very fine balance trying to meet several criteria, especially with multiple types of controllers, such as the PD controller I explored.
+
+
 # Table of Contents
 - [Introduction](#baseline-design)
 - [Equations of Motion](#my-final-design)
@@ -19,10 +44,86 @@ Group: Nayana Zachariah, Catherine Seo, Suri Skomra, Ei Thiri Kyaw
 
 For a well-designed submarine, when the center of buoyancy (CoB) is above the center of gravity (CoG), the passive restoring torque in roll stabilizes the vehicle more easily even with less precise control. However, yaw has no passive hydrostatic restoring torque, so knowing the rotational inertia parameter is crucial to fine-tuning the submarine’s heading control.
 
-Cornell University Autonomous Underwater Vehicle Project Team, from which we got data, uses a Linear Quadratic Regulator controller, and we used a PD-equivalent system to derive our ODE since LQR uses angular position as its feedback state. 
+Cornell University Autonomous Underwater Vehicle Project Team, from which we got data, uses a Linear Quadratic Regulator controller, and we used a PD-equivalent system to derive our ODE since LQR uses angular position as its feedback state.
 
 
-# Equations of Motion
+# Equations of Motion  [1][2][3][4][5][6][7][8][9]
+
+An autonomous underwater vehicle (AUV) operates with six degrees of freedom, consisting of three translational motions (surge, sway, and heave) and three rotational motions (roll, pitch, and yaw). For the purposes of this study, we focused on the yaw motion of the vehicle, which describes its rotation about the vertical axis. This allows us to simplify the dynamic model by isolating the forces and moments that contribute to changes in the vehicle's heading.
+
+The primary forces and moments considered in the yaw motion of the AUV are:
+
+- **Thruster-generated torque:** The thrusters generate forces that act at a distance from the vehicle's center of mass. These forces produce a net moment about the vertical axis, allowing the vehicle to change its heading.
+
+- **Hydrodynamic damping:** As the vehicle rotates underwater, the surrounding fluid exerts resistive forces on its surfaces. These forces produce a moment that opposes the direction of rotation. For simplicity, this moment is modeled as being linearly proportional to angular velocity.
+
+- **Rotational inertia:** The moment of inertia of the vehicle determines its resistance to angular acceleration. A vehicle with a greater moment of inertia requires more torque to achieve the same angular acceleration.
+
+- **Weight and buoyancy:** Gravitational and buoyant forces act vertically through the center of gravity and center of buoyancy, respectively. Under the assumed operating conditions, these forces do not produce a moment about the vertical yaw axis.
+
+- **External disturbances:** Water currents and turbulence may introduce additional forces and moments. However, these disturbances are neglected in the simplified model.
+
+**ODE:**
+
+$$
+I\frac{d^2\theta}{dt^2}+b\frac{d\theta}{dt}=\tau(t)
+$$
+
+$I$ ($\mathrm{kg}\cdot\mathrm{m}^2$) = Moment of inertia that describes how difficult it is to change the submarine’s angular velocity about its yaw axis. High $I$ value means more mass is distributed away from its axis.
+
+$b$ ($\frac{\mathrm{N}\cdot\mathrm{m}\cdot\mathrm{s}}{\mathrm{rad}}$) = Rotational damping coefficient describes the hydrodynamic resistance of the submarine when rotating in water. High $b$ value means more torque is required to remain in the same angular velocity.
+
+**Laplace transform:**
+
+$$
+I\mathcal{L}\left\{\frac{d^2\theta}{dt^2}\right\}
++b\mathcal{L}\left\{\frac{d\theta}{dt}\right\}
+=\mathcal{L}\{\tau(t)\}
+$$
+
+Laplace transform properties:
+
+$$
+\mathcal{L}\left\{\frac{d\theta}{dt}\right\}
+=s\Theta(s)-\theta(0)
+$$
+
+$$
+\mathcal{L}\left\{\frac{d^2\theta}{dt^2}\right\}
+=s^2\Theta(s)-s\theta(0)-\dot{\theta}(0)
+$$
+
+$$
+I[s^2\Theta(s)-s\theta(0)-\dot{\theta}(0)]
++b[s\Theta(s)-\theta(0)]=T(s)
+$$
+
+Initial conditions:
+
+- $\theta(0)=0$
+- $\dot{\theta}(0)=0$
+
+$$
+Is^2\Theta(s)+bs\Theta(s)=T(s)
+$$
+
+$$
+(Is^2+bs)\Theta(s)=T(s)
+$$
+
+**Transfer function:**
+
+$$
+\frac{\text{output}}{\text{input}}
+=\frac{\text{angular position}}{\text{applied torque}}
+=\frac{\Theta(s)}{T(s)}
+=\frac{1}{Is^2+bs}
+$$
+
+
+
+
+
 
 An autonomous underwater vehicle (AUV) operates with six degrees of freedom, consisting of three translational motions (surge, sway, and heave) and three rotational motions (roll, pitch, and yaw). For the purposes of this study, we focused on the yaw motion of the vehicle, which describes its rotation about the vertical axis. This allows us to simplify the dynamic model by isolating the forces and moments that contribute to changes in the vehicle's heading.
 
