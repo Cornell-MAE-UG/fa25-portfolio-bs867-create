@@ -37,7 +37,7 @@ We used modeling with ODEs, transfer functions, state space models, block diagra
 
 # Table of Contents
 - [Introduction](#introduction)
-- [Equations of Motion](#equations-of-motion-123456789)
+- [Equations of Motion](#equations-of-motion)
 - [Open Loop Analysis](#open-loop-analysis-1234567)
 - [State Space](#state-space-1234567)
 - [Closed Loop Feedback Controller](#closed-loop-feedback-controller-89)
@@ -55,6 +55,7 @@ Cornell University Autonomous Underwater Vehicle Project Team, from which we got
 Figure 2: AUV prepared for deployment before entering the waterik
 
 # Equations of Motion  [1][2][3][4][5][6][7][8][9]
+{: #equations-of-motion}
 
 An autonomous underwater vehicle (AUV) operates with six degrees of freedom, consisting of three translational motions (surge, sway, and heave) and three rotational motions (roll, pitch, and yaw). For the purposes of this study, we focused on the yaw motion of the vehicle, which describes its rotation about the vertical axis. This allows us to simplify the dynamic model by isolating the forces and moments that contribute to changes in the vehicle's heading.
 
