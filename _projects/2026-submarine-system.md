@@ -238,8 +238,7 @@ $$
 
 <img src="{{ '/assets/images/s3.png' | relative_url }}" alt="s3" width="500">
 
-Figure 6: Open loop response to a unit step torque input. Left: heading increases over time. Right: angular velocity approaches
-its steady state value of 0.07184 rad/s, shown by the dashed line[8]. 
+Figure 6: Open loop response to a unit step torque input. Left: heading increases over time. Right: angular velocity approaches its steady state value of 0.07184 rad/s, shown by the dashed line[8]. 
 
 $$
 G(s)=\frac{1}{13.32s^2+13.92s}
@@ -453,6 +452,7 @@ G_U(s)=\frac{K_p(Is^2+bs)}{Is^2+(b+K_d)s+K_p}
 $$
 
 <img src="{{ '/assets/images/s9.png' | relative_url }}" alt="s9" width="500">
+
 Figure 12: Closed-loop block diagram of the AUV yaw system with a proportional-derivative (PD) controller. Proportional feedback uses the heading error, while derivative feedback uses the yaw rate.
 
 
@@ -476,7 +476,7 @@ This case study explores the active submarine system’s ability to control head
 # Appendix
 ### Data
 
-[1] Yaw_0.100hz (https://drive.google.com/file/d/1wit_u2cBR4GMOjX6djbIpZCuGwkSrU1N/view)
+[1](https://drive.google.com/file/d/1wit_u2cBR4GMOjX6djbIpZCuGwkSrU1N/view) Yaw_0.100hz 
 
 [2] Yaw_0.150hz (https://drive.google.com/file/d/1HdFTNtuoAw0GfanAuAmO8c2l9N2USFN4/view)
 
