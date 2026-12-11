@@ -36,8 +36,8 @@ We used modeling with ODEs, transfer functions, state space models, block diagra
 
 
 # Table of Contents
-- [Introduction](#baseline-design)
-- [Equations of Motion](#my-final-design-123456789)
+- [Introduction](#introduction)
+- [Equations of Motion](#equations-of-motion-123456789)
 - [Open Loop Analysis](#open-loop-analysis-1234567)
 - [State Space](#state-space-1234567)
 - [Closed Loop Feedback Controller](#closed-loop-feedback-controller-89)
