@@ -478,17 +478,17 @@ This case study explores the active submarine system’s ability to control head
 
 [1] Yaw_0.100hz (https://drive.google.com/file/d/1wit_u2cBR4GMOjX6djbIpZCuGwkSrU1N/view)
 
-[2] Yaw_0.150hz 
+[2] Yaw_0.150hz (https://drive.google.com/file/d/1HdFTNtuoAw0GfanAuAmO8c2l9N2USFN4/view)
 
-[3] Yaw_0.200hz
+[3] Yaw_0.200hz (https://drive.google.com/file/d/1tgyzlagqDm6DBHA10wRV4_1BXcyn1Qcm/view)
 
-[4] Yaw_0.300hz
+[4] Yaw_0.300hz (https://drive.google.com/file/d/1iPpfScx1T_1HRFIUBtI_x_JEPriMUOkp/view)
 
-[5] Yaw_0.500hz
+[5] Yaw_0.500hz (https://drive.google.com/file/d/1Pge7Q6UkJf6hplOLQXOf1WWqMWe0i4jD/view)
 
-[6] Yaw_0.650hz
+[6] Yaw_0.650hz (https://drive.google.com/file/d/15dg2dHIRXFcK8RDXKX27E8CNHUKoW_a9/view)
 
-[7] Yaw_0.900hz
+[7] Yaw_0.900hz (https://drive.google.com/file/d/1J5vfz9WjnHj3XCktoe6dxiaFOkbCW3ri/view)
 
 [8] ChatGPT
 
